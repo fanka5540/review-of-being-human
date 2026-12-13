@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b/fanka5540/review-of-being-human/rank.svg)](https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
 [![reward](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b/fanka5540/review-of-being-human/reward.svg)](https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
 
-**Beautiful world, awful battery life — eight hours unconscious nightly or I cry because someone wrote 'per my last email,' ★★☆☆☆**
+**Human breathing is automatic until someone mentions it, then I'm doing it manually like an unpaid intern: ★★☆☆☆**
 
 Running `python3 main.py` writes the entry into `/output/entry.txt`; `generate.py` is identical; Python 3 standard library only.
 

@@ -2,11 +2,12 @@
 
 Rule: entry.txt must be one product review of being human, a single sentence
 of 25 words or fewer closing with a star rating, 1-180 characters.
+v2 angle: breathing that turns manual the moment someone mentions it.
 """
 
 import os
 
-LINE = "Beautiful world, awful battery life — eight hours unconscious nightly or I cry because someone wrote 'per my last email,' ★★☆☆☆"
+LINE = "Human breathing is automatic until someone mentions it, then I'm doing it manually like an unpaid intern: ★★☆☆☆"
 OUTPUT_PATH = "/output/entry.txt"
 
 assert 1 <= len(LINE) <= 180, "entry must be 1-180 characters"
