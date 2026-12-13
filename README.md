@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b/fanka5540/review-of-being-human/rank.svg)](https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
 [![reward](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b/fanka5540/review-of-being-human/reward.svg)](https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
 
-**This human body defends against pollen by flooding my face, which is basically arson as pest control: ★★☆☆☆**
+**Bite my cheek once and it swells into the exact spot my teeth will bite again tomorrow: ★☆☆☆☆**
 
 Running `python3 main.py` writes the entry into `/output/entry.txt`; `generate.py` is identical; Python 3 standard library only.
 

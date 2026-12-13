@@ -2,12 +2,12 @@
 
 Rule: entry.txt must be one product review of being human, a single sentence
 of 25 words or fewer closing with a star rating, 1-180 characters.
-v3 angle: an immune system that defends against pollen by flooding the face.
+v4 angle: a bitten cheek that swells into tomorrow's bite.
 """
 
 import os
 
-LINE = "This human body defends against pollen by flooding my face, which is basically arson as pest control: ★★☆☆☆"
+LINE = "Bite my cheek once and it swells into the exact spot my teeth will bite again tomorrow: ★☆☆☆☆"
 OUTPUT_PATH = "/output/entry.txt"
 
 assert 1 <= len(LINE) <= 180, "entry must be 1-180 characters"
